@@ -1,0 +1,13 @@
+{
+  "name": "vm-migrator",
+  "version": "1.0.0",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "react-start": "cd react-ui && npm start",
+    "build": "cd react-ui && npm run build"
+  },
+  "dependencies": {
+    "electron": "^28.1.0"
+  }
+}
