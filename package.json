@@ -8,6 +8,6 @@
     "build": "cd react-ui && npm run build"
   },
   "dependencies": {
-    "electron": "^28.1.0"
+    "electron": "^38.0.0"
   }
 }
